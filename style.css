@@ -1,0 +1,114 @@
+.carousel-item>.carousel-caption{
+    position: absolute;
+    bottom: 220px;
+    z-index: 1;
+    color: rgb(240, 221, 221);
+}
+
+.carousel-item>.carousel-caption h5{
+    font-size: 35px;
+    text-transform: uppercase;
+}
+
+.carousel-item>.carousel-caption p{
+    margin: auto;
+    font-size: 20px;
+    width: 40%;
+}
+
+.carousel-inner::before{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    position: absolute;
+    top: 0;
+    z-index: 1;
+}
+
+.section-padding{
+    padding: 100px 0;
+    background-color: rgb(185, 185, 245);
+}
+
+.about-text{
+    padding-top: 30px;
+}
+.about-text h2{
+    width: 70%;
+    
+}
+.about-text p{
+    font-size: 17px;
+}
+
+/* Mobile Responsive Fixes */
+@media (max-width: 768px) {
+    /* Carousel Mobile Fix */
+    .carousel-item>.carousel-caption {
+        bottom: 80px !important;
+    }
+    
+    .carousel-item>.carousel-caption h5 {
+        font-size: 18px !important;
+    }
+    
+    .carousel-item>.carousel-caption p {
+        font-size: 14px !important;
+        width: 90% !important;
+    }
+    
+    /* Section Padding Mobile Fix */
+    .section-padding {
+        padding: 50px 0 !important;
+    }
+    
+    /* About Section Mobile Fix */
+    .about-text {
+        padding-top: 20px;
+    }
+    
+    .about-text h2 {
+        width: 100% !important;
+        font-size: 20px !important;
+    }
+    
+    .about-text p {
+        font-size: 14px !important;
+    }
+    
+    /* Layout Mobile Fix */
+    .col-4, .col-8 {
+        width: 100% !important;
+    }
+    
+    /* Fixed navbar adjustment for mobile */
+    body {
+        padding-top: 130px !important;
+    }
+    
+    .logout-btn {
+        margin-top: 10px;
+        margin-left: 0 !important;
+        width: 100%;
+    }
+}
+
+/* Small Mobile Fixes */
+@media (max-width: 576px) {
+    .carousel-item>.carousel-caption {
+        bottom: 50px !important;
+    }
+    
+    .carousel-item>.carousel-caption h5 {
+        font-size: 16px !important;
+    }
+    
+    .carousel-item>.carousel-caption p {
+        font-size: 12px !important;
+    }
+    
+    .section-padding {
+        padding: 30px 0 !important;
+    }
+}
